@@ -1,0 +1,21 @@
+<h3>Courses Overview</h3>
+<table class="table table-bordered">
+  <thead>
+    <tr>
+      <th>Code</th>
+      <th>Name</th>
+      <th>Credit Hours</th>
+      <th>Number of Students</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for course in courses %}
+    <tr>
+      <td>{{ course.code }}</td>
+      <td>{{ course.name }}</td>
+      <td>{{ course.credit_hours }}</td>
+      <td>{{ course.num_students }}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
